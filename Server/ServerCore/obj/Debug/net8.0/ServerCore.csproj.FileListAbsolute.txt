@@ -1,0 +1,11 @@
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\bin\Debug\net8.0\ServerCore.deps.json
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\bin\Debug\net8.0\ServerCore.dll
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\bin\Debug\net8.0\ServerCore.pdb
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.AssemblyInfoInputs.cache
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.AssemblyInfo.cs
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.csproj.CoreCompileInputs.cache
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.dll
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\refint\ServerCore.dll
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ServerCore.pdb
+C:\Coding\Unity\MapleLike\MapleLike\Server\ServerCore\obj\Debug\net8.0\ref\ServerCore.dll
